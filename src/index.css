@@ -1,0 +1,14 @@
+* {
+  font-family: "Bricolage Grotesque", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-family: "Lora", serif;
+}
+
+.box2 {
+  box-shadow: 17px 17px 23px #bebebe,
+    -17px -17px 23px #ffffff;
+}
